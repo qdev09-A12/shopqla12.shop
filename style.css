@@ -1,0 +1,198 @@
+.dieu_huong{
+    opacity: 0;
+    position: absolute;
+}
+html, body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+body{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    background: #FDBB2D;
+    background: linear-gradient(0deg, rgba(255, 255, 0, 0.551) 0%, rgba(255, 255, 255, 1) 100%);
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    background-size: cover;
+}
+.nav{
+    background-color: yellow;
+    width: 100%;
+    display: flex;
+    padding: 0.7rem;
+    left: 0;
+    position: absolute;
+}
+.buttom{
+    display: flex;
+}
+ul{
+    display: flex;
+    list-style: none;
+    justify-content: center;
+    text-align: center;
+    font-weight: 540;
+    font-size: 16px;
+}
+.buttom ul {
+    justify-content: space-between;
+    list-style: none;
+    
+}
+
+.buttom ul li a {
+    text-decoration: none;
+}
+#trang_chu{
+    position: absolute;
+    left: 30%;
+    top: 18px;
+}
+#sp{
+    position: absolute;
+    left: 48%;
+    top:18px;
+}
+#mau_photo{
+    position: absolute;
+    left: 66%;
+    top: 18px
+}
+#lien_he{
+    position: absolute;
+    left: 84%;
+    top: 18px
+}
+.logo{
+    position: absolute;
+    top: -42px;
+    left: 50px;
+    width: 140px;
+    height: 140px;
+    display: inline-block;
+    background-color: yellow;
+    border-radius: 50%;
+    text-align: center;
+}
+.logo_shop{
+    position: absolute;
+    top: 60px;
+    left: 50px;
+}
+.dau_trang_logo{
+    text-align: center;
+}
+.lua-chon{
+    appearance: none;
+    border: none;
+    background-color: yellow;
+    outline: none;
+    color: blue;
+    font-weight: 545;
+    font-size: 16px;
+}
+.nut_bam_home a:hover{
+    transform: translateY(-6px);
+    transition: 0.7s;
+    color: orangered;
+}
+.welcome{
+    width: 70%;
+    margin: auto;
+    height: 30px;
+    margin-top: 100px;
+    text-align: center;
+    padding-top: 10px;
+    white-space: nowrap; 
+    color: rgb(239, 84, 110);
+    overflow: hidden;
+    font-size: 17px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.welcome .chay{
+    display: inline-block;
+    width: 50%;
+    animation: run 10s linear infinite;
+}
+@keyframes run{
+    from{
+        transform: translateX(150%);
+    }
+    to{
+        transform: translateX(-188%);
+    }
+}
+.line-text {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-family: monospace;
+  font-weight: bold;
+}
+
+.line-text::before,
+.line-text::after {
+  content: "";
+  flex: 1;
+  border-bottom: 2px solid rgba(0, 0, 0, 0.4);
+}
+
+.line-text::before {
+  margin-right: 15px;
+}
+
+.line-text::after {
+  margin-left: 15px;
+}
+#hang1{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 30px;
+    margin-top: 50px;
+}
+#hang1 div{
+    background-color: rgba(255, 255, 255, 0.433);
+    width: 17%;
+    height: 22em;
+    filter: blur(5);
+    padding: 0px 10px;
+    overflow: hidden;
+    text-align: center;
+    justify-content: center;
+    box-shadow: 0 0 10px black;
+    border-radius: 5px;
+}
+#hang1 div:hover{
+    background-color: rgba(255, 192, 203, 0.412);
+    transition: 0.5s;
+    transform: translateY(-8px);
+}
+#hang1 div img{
+    width: 100%;
+    height: 150px;
+    padding-top: 10px;
+    padding-bottom: 20px;
+}
+#hang1 p{
+    font-size: 18px;
+}
+#hang1 p:nth-of-type(2){
+    color: rgb(11, 196, 11);
+    font-weight: 700;
+    font-family:Arial, Helvetica, sans-serif;
+}
+#hang1 a{
+    margin-left: 15px;
+    opacity: 0;
+}
+#hang1 div:hover a{
+    opacity: 1;
+    transition: 1s;
+}
+#hang1 a:hover{
+    color: rgba(255, 0, 0, 0.607);
+    transition: 0.5s;
+}
